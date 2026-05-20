@@ -9,6 +9,8 @@ from prometheus_client import CONTENT_TYPE_LATEST, Counter, Histogram, generate_
 from pythonjsonlogger import jsonlogger
 
 
+import utils.transport
+import utils.session
 handler = logging.StreamHandler()
 handler.setFormatter(jsonlogger.JsonFormatter("%(asctime)s %(levelname)s %(name)s %(message)s %(trace_id)s %(span_id)s"))
 logger = logging.getLogger("test-api")
